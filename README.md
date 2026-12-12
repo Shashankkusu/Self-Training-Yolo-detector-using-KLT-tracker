@@ -18,6 +18,7 @@ A YOLO-based drone detector that automatically improves itself from video. When 
 | File | Description |
 | :--- | :--- |
 | [`a.py`](a.py) | Main real-time detection and online self-training script (YOLO + KLT tracking + background fine-tuning). |
+| [`test.py`](test.py) | Evaluates `best.pt` on `1.mp4`, prints detection metrics, and saves the annotated output to [`final.mp4`](final.mp4). |
 | [`finetune_video.py`](finetune_video.py) | Simpler video fine-tuning script: uses YOLO, falls back to KLT when missed, prompts manual box drawing if lost, then fine-tunes. |
 | [`train_on_video.py`](train_on_video.py) | Extracts frames from a video, auto-annotates them with `best.pt`, and retrains the model. |
 | [`create_dataset_from_video.py`](create_dataset_from_video.py) | Uses `yolov8l-obb.pt` to auto-label video frames into a train/val OBB dataset and trains `best.pt`. |
@@ -45,3 +46,13 @@ python a.py
 - **`D`** — Toggle detection overlays
 - **`R`** — Reset KLT tracker
 - **`ESC`** — Quit and view session summary
+
+---
+
+## Results (`test.py` on `1.mp4`)
+
+| Metric | Value |
+| :--- | :--- |
+| Frames Detected | `1148 / 1597` (`71.9%`) |
+| Average Confidence | `0.631` |
+| Output Video | [`final.mp4`](final.mp4) |
