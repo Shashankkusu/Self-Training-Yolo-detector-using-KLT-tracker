@@ -51,9 +51,9 @@ python a.py
 
 ## Results (`test.py` on `1.mp4`)
 
-| Model | Frames Detected | Average Confidence |
-| :--- | :--- | :--- |
-| `best.pt` (Before self-training) | `1148 / 1597` (`71.9%`) | `0.631` |
-| `final.pt` (Final self-trained model) | `1497 / 1597` (`93.7%`) | `0.629` |
-
-Output video: [`final.mp4`](final.mp4)
+| Model | Frames Detected | Average Confidence | Output Video |
+| :--- | :--- | :--- | :--- |
+| `best.pt` | `1148 / 1597` (`71.9%`) | `0.631` | `best.mp4` |
+| `best1.pt` | `1461 / 1597` (`91.5%`) | `0.621` | `best1.mp4` |
+| `best2.pt` | `1261 / 1597` (`79.0%`) | `0.685` | `best2.mp4` |
+| `last.pt` | `1497 / 1597` (`93.7%`) | `0.629` | `last.mp4` |
